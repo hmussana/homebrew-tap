@@ -2,7 +2,13 @@
 
 ```bash
 brew tap hmussana/tap
+brew trust hmussana/tap
 brew install tlscliff
 ```
 
-Also hosts a Scoop manifest under `scoop/` for Windows.
+Scoop:
+
+```powershell
+scoop bucket add hmussana https://github.com/hmussana/homebrew-tap
+scoop install tlscliff
+```
